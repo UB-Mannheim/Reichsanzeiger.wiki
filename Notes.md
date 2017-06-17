@@ -1,0 +1,29 @@
+# Notes for the digital edition of Staatsanzeigers / Reichsanzeigers
+
+## Known scan problems
+
+- duplicate scan [142-9550/0358](https://digi.bib.uni-mannheim.de/~stweil/iipmooviewer/?path=/var/www/reichsanzeiger/film/142-9550/0358.jp2&server=/iipsrv.fcgi) and [142-9550/0359](https://digi.bib.uni-mannheim.de/~stweil/iipmooviewer/?path=/var/www/reichsanzeiger/film/142-9550/0359.jp2&server=/iipsrv.fcgi)
+
+- high constrast [142-9550/0471](https://digi.bib.uni-mannheim.de/~stweil/iipmooviewer/?path=/var/www/reichsanzeiger/film/142-9550/0471.jp2&server=/iipsrv.fcgi), links sehr hell, rechts hell / dunkel
+
+
+## Incomplete issues
+
+- 1888 / 66 (beginnt mit Beilage)
+
+
+## Elements for meta data
+
+- Erste Beilage
+- Zweite Beilage
+- ...
+- Sechste Beilage
+- Warenzeichenbeilage
+- Deutsche Verlustlisten
+- Zentral-Handelsregister für das Deutsche Reich
+
+
+## List of special pages / microfilms
+
+- film/041-9922/0495.jp2 right: Feracop Mikrofilm-Lohndienst (10.9.93)
+- film/041-9922/0496.jp2 left: Feracop Mikrofilm-Lohndienst (10.9.93)

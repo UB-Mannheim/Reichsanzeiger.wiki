@@ -14,5 +14,5 @@ A week ago we started OCR again with an improved Fraktur model for Tesseract (st
 
 ## Notes
 
-Problems (bad scans, missing issues) and other notes related to the digital presentation
+Problems (bad scans, missing journal issues) and other notes related to the digital presentation
 are documented [here](Notes).

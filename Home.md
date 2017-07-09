@@ -1,8 +1,15 @@
 Welcome to the Reichsanzeiger wiki!
 
+## Digital edition of the Reichsanzeiger
+
+The [digital edition of the Reichsanzeiger](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/) is prepared by Mannheim University Library. Report any issues [here](https://github.com/UB-Mannheim/Reichsanzeiger/issues).
+
 ## News
 
 Here we inform about changes in the digital presentation.
+
+### 2017-07-09
+A week ago we started OCR again with an improved Fraktur model for Tesseract (still based on Tesseract 3.05 technology, so not using LSTM). We use four compute servers with 72 (32+16+16+8) Tesseract processes simultaneously. That increased the number of scans covered by OCR from 54,000 to more than 120,000 up to now, and hopefully we'll have processed all scans in a few weeks.
 
 
 ## Notes

@@ -1,4 +1,4 @@
-# Notes for the digital edition of Staatsanzeigers / Reichsanzeigers
+# Notes for the digital edition of Staatsanzeiger / Reichsanzeiger
 
 ## Known scan problems
 

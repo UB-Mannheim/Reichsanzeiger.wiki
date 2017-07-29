@@ -8,8 +8,13 @@ The [digital edition of the Reichsanzeiger](https://digi.bib.uni-mannheim.de/per
 
 Here we inform about changes in the digital presentation.
 
+### 2017-07-29
+Since a couple of days there is also a new experimental search index which allows [fuzzy searchs](http://ub-blade-02.bib.uni-mannheim.de:8080/search/?q=Berlin~) tolerating some of the errors made by OCR. It is using the [Fess](https://github.com/codelibs/fess) Enterprise Search Server.
+
+We now have nearly 340.000 scans processed by OCR, and most of them are already in our search index.
+
 ### 2017-07-20
-Now more than 250,000 scans can be [searched locally](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/suche/).
+Now more than 250,000 scans can be [searched locally](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/suche/). The search is based on [Xapian Omega](https://xapian.org/docs/omega/overview.html).
 
 ### 2017-07-09
 A week ago we started OCR again with an improved Fraktur model for Tesseract (still based on Tesseract 3.05 technology, so not using LSTM). We use four compute servers with 72 (32+16+16+8) Tesseract processes simultaneously. That increased the number of scans covered by OCR from 54,000 to more than 120,000 up to now, and hopefully we'll have processed all scans in a few weeks.

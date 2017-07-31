@@ -10,6 +10,7 @@
 
 - Skewed scans with different angles for left and right side [056-9937/0014](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/056-9937/0014.jp2). Those scans result in very bad OCR results.
 
+- Extremely high resource needs for Tesseract OCR [030-8471/0651](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/030-8471/0651.jp2), double page with large tables takes about 2600 s.
 ## Incomplete issues
 
 - 1888 / 66 (beginnt mit Beilage)

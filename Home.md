@@ -8,8 +8,14 @@ The [digital edition of the Reichsanzeiger](https://digi.bib.uni-mannheim.de/per
 
 Here we inform about changes in the digital presentation.
 
+### 2017-08-02
+OCR for Reichsanzeiger was just finished when Ray Smith published [new trained OCR models](https://github.com/tesseract-ocr/tessdata/commit/3a94ddd47be01fd897cbe31f05cbd2301454cf8a) for Tesseract. These new models are very promising, because they improve OCR for Fraktur a lot, although there are also some regressions (missing paragraph character, bugs like ß/B confusion in word list). So as soon as that bugs are fixed, there will be a new round trip of OCR. Compare some [new results](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170801/001-1879/0011.hocr) with the [old ones](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/001-1879/0011.hocr).
+
+### 2017-08-01
+OCR for all images is finished! We now have more than 360,000 text files produced by Tesseract.
+
 ### 2017-07-29
-Since a couple of days there is also a new experimental search index which allows [fuzzy searchs](http://ub-blade-02.bib.uni-mannheim.de:8080/search/?q=Berlin~) tolerating some of the errors made by OCR. It is using the [Fess](https://github.com/codelibs/fess) Enterprise Search Server.
+Since a couple of days there is also a new experimental search index which allows [fuzzy searchs](http://ub-backup.bib.uni-mannheim.de:8080/search/?q=Berlin~) tolerating some of the errors made by OCR. It is using the [Fess](https://github.com/codelibs/fess) Enterprise Search Server. (2017-08-02: updated URL)
 
 We now have nearly 340.000 scans processed by OCR, and most of them are already in our search index.
 

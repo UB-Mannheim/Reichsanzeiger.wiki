@@ -1,8 +1,11 @@
 # Notes for the digital edition of Staatsanzeiger / Reichsanzeiger
 
-## Known scan problems
+## Duplicate scans
 
-- Duplicate scan [142-9550/0358](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0358.jp2) and [142-9550/0359](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0359.jp2).
+- [142-9550/0358](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0358.jp2) and [142-9550/0359](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0359.jp2)
+- [020-7939/0064](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0064.jp2) and [020-7939/0065](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0065.jp2)
+
+## Known OCR and scan problems
 
 - High constrast [142-9550/0471](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0471.jp2), links sehr hell, rechts hell / dunkel.
 
@@ -11,9 +14,10 @@
 - Skewed scans with different angles for left and right side [056-9937/0014](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/056-9937/0014.jp2). Those scans result in very bad OCR results.
 
 - Extremely high resource needs for Tesseract OCR [030-8471/0651](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/030-8471/0651.jp2), double page with large tables takes about 2600 s.
+
 ## Incomplete issues
 
-- 1888 / 66 (beginnt mit Beilage)
+- 1888 / 66 (starts with Beilage)
 
 
 ## Elements for meta data

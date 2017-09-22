@@ -7,11 +7,11 @@
 
 ## Known OCR and scan problems
 
-- High constrast [142-9550/0471](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0471.jp2), links sehr hell, rechts hell / dunkel.
+- High constrast [142-9550/0471](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0471.jp2), left side very light, right side light / dark.
 
 - Translucent [005-7924/0223](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/005-7924/0223.jp2). Such scans need very much time with Tesseract, and Tesseract reports many diacritics.
 
-- Skewed scans with different angles for left and right side [056-9937/0014](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/056-9937/0014.jp2). Those scans result in very bad OCR results.
+- Skewed scans with different angles for left and right side [056-9937/0014](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/056-9937/0014.jp2), 072-7991/0011 [(ocr)](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/072-7991/0011.hocr). Those scans result in very bad OCR results, typically with long sequences of 11111.
 
 ## OCR problems with Tesseract
 

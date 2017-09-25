@@ -28,6 +28,10 @@ results, because it "detects" words like
 [_Internet_](https://ub-backup.bib.uni-mannheim.de/cgi-bin/omega?P=internet)
 which did definitely not exist before 1945.
 
+The dictionary also contains lots of confusions (B / ß, ii / ü).
+In addition, several characters were not trained and cannot be
+recognized therefore, notably the paragraph and tilde characters.
+
 ### OCR of tables
 
 - Extremely high resource needs for Tesseract OCR [030-8471/0651](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/030-8471/0651.jp2), double page with large tables takes about 2600 s.

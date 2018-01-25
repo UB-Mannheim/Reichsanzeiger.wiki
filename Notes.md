@@ -10,6 +10,11 @@
 - 1888 / 66 (starts with Beilage)
 
 
+## Bad scans
+
+- [005-9886/0048](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/005-9886/0048.jp2) (Text im Falz unvollständig)
+
+
 ## Elements for meta data
 
 - Erste Beilage

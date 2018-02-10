@@ -30,3 +30,8 @@
 
 - film/041-9922/0495.jp2 right: Feracop Mikrofilm-Lohndienst (10.9.93)
 - film/041-9922/0496.jp2 left: Feracop Mikrofilm-Lohndienst (10.9.93)
+
+
+## Pages with handwritten notes
+
+- [021-8981/0005.jp2](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/021-8981/0005.jp2)

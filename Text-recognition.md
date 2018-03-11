@@ -18,7 +18,7 @@ and are very promising, so the next text recognition will use LSTM.
 
 - Skewed scans with different angles for left and right side [056-9937/0014](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/056-9937/0014.jp2), 072-7991/0011 ([ocr](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/072-7991/0011.hocr), [best ocr](https://ub-backup.bib.uni-mannheim.de/~stweil/tesseract-4.0.0-alpha.20170915-13-g88336/072-7991/0011.hocr)). Those scans result in very bad OCR results, typically with long sequences of 11111.
 
-- Unsharp scans [037-9918/0108](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/037-9918/0108.jp2).
+- Unsharp scans [037-9918/0108](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/037-9918/0108.jp2) ([ocr](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/037-9918/0108.hocr)).
 
 ## OCR problems with Tesseract
 

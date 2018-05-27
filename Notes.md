@@ -16,6 +16,11 @@
 - [005-9886/0048](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/005-9886/0048.jp2) (Text im Falz unvollständig)
 
 
+## Inserts
+
+- [1896, Nr. 112](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-8061/0149.jp2) – 25 Jahre Frankfurter Friedensschluss
+
+
 ## Elements for meta data
 
 - Erste Beilage

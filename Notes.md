@@ -13,7 +13,7 @@
 
 ## Bad scans
 
-- [005-9886/0048](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/005-9886/0048.jp2) (Text im Falz unvollständig)
+- [005-9886/0025](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/005-9886/0025.jp2), [005-9886/0048](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/005-9886/0048.jp2) (Text im Falz unvollständig)
 
 
 ## Inserts

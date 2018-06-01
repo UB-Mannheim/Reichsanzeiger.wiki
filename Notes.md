@@ -35,7 +35,7 @@
 
 ## List of special pages / microfilms
 
--[059-9467/0064](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/059-9467/0064.jp2): Feracop Mikrofilm-Lohndienst (18.9.72)
+- [059-9467/0064](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/059-9467/0064.jp2): Feracop Mikrofilm-Lohndienst (18.9.72)
 - 041-9922/0495 right: Feracop Mikrofilm-Lohndienst (10.9.93)
 - 041-9922/0496 left: Feracop Mikrofilm-Lohndienst (10.9.93)
 

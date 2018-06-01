@@ -2,6 +2,7 @@
 
 ## Duplicate scans
 
+- [097-9978/0024](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/097-9978/0024.jp2) and [097-9978/0025](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/097-9978/0025.jp2)
 - [142-9550/0358](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0358.jp2) and [142-9550/0359](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0359.jp2)
 - [020-7939/0064](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0064.jp2) and [020-7939/0065](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0065.jp2)
 - [002-8443/0740](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8443/0740.jp2) and [002-8443/0741](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8443/0741.jp2), [002-8443/0742](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8443/0742.jp2)

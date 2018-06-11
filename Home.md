@@ -8,6 +8,9 @@ The [digital edition of the Reichsanzeiger](https://digi.bib.uni-mannheim.de/per
 
 Here we inform about changes in the digital presentation.
 
+### 2018-06-11
+FESS had a configuration value which told it to delete an index older than 300 days. So it did now. That means it is currently building a new index. Until that process is finished, search results from the FESS search will be incomplete.
+
 ### 2017-08-02
 OCR for Reichsanzeiger was just finished when Ray Smith published [new trained OCR models](https://github.com/tesseract-ocr/tessdata/commit/3a94ddd47be01fd897cbe31f05cbd2301454cf8a) for Tesseract. These new models are very promising, because they improve OCR for Fraktur a lot, although there are also some regressions (missing paragraph character, bugs like ß/B confusion in word list). So as soon as that bugs are fixed, there will be a new round trip of OCR. Compare some [new results](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170801/001-1879/0011.hocr) with the [old ones](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/001-1879/0011.hocr).
 

@@ -15,7 +15,7 @@
 ## Bad scans
 
 - [005-9886/0025](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/005-9886/0025.jp2), [005-9886/0048](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/005-9886/0048.jp2) (Text im Falz unvollständig)
-
+- [046-9927/0099](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/046-9927/0099.jp2) (Belichtung zu hell, unscharf)
 
 ## Inserts
 

@@ -26,7 +26,8 @@ and are very promising, so the next text recognition will use LSTM.
 
 Tesseract uses a dictionary. This leads to funny unwanted
 results, because it "detects" words like
-[_computer_](https://ub-backup.bib.uni-mannheim.de/cgi-bin/omega?P=computer) or
+[_computer_](https://ub-backup.bib.uni-mannheim.de/cgi-bin/omega?P=computer),
+[_Google_](http://ub-backup.bib.uni-mannheim.de:8080/search/?q=Google) or
 [_Internet_](https://ub-backup.bib.uni-mannheim.de/cgi-bin/omega?P=internet)
 which did definitely not exist before 1945.
 

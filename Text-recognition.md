@@ -51,8 +51,10 @@ recognized therefore, notably the paragraph and tilde characters.
 | [1944-01-03 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/046-8487/0007.jp2)|29.4 %|34.8 %|14.0 %|21.0 %|
 
 (1) Tesseract 4.0.0-alpha.20170703 \
-(2) Tesseract 4.0.0-beta.4 \
-CER Character error rate \
-WER Word error rate
+(2) Tesseract 4.0.0-beta.4
 
-See [original data](https://digi.bib.uni-mannheim.de/~stweil/Reichsanzeiger/OCR-Genauigkeit/) for more details.
+CER = Character error rate \
+WER = Word error rate \
+accuracy = 100 % - (error rate)
+
+The accuracy was measures using the [ocr-evaluation-tools](https://github.com/ryanfb/ancientgreekocr-ocr-evaluation-tools). See [original data](https://digi.bib.uni-mannheim.de/~stweil/Reichsanzeiger/OCR-Genauigkeit/) for more details.

@@ -40,3 +40,19 @@ recognized therefore, notably the paragraph and tilde characters.
 - Extremely high resource needs for Tesseract OCR [030-8471/0651](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/030-8471/0651.jp2) ([ocr](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/030-8471/0651.hocr), [best ocr](https://ub-backup.bib.uni-mannheim.de/~stweil/tesseract-4.0.0-alpha.20170915-13-g88336/030-8471/0651.hocr)), double page with large tables takes about 2600 s.
 
 - Wrong table decomposition (OCR does not respect table columns) [167-9449/0015](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/167-9449/0015.jp2) ([ocr](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/167-9449/0015.hocr), [best ocr](https://ub-backup.bib.uni-mannheim.de/~stweil/tesseract-4.0.0-alpha.20170915-13-g88336/167-9449/0015.hocr)), see wrong text _Gebiet des Generalgouvernements Türkei_.
+
+## Accuracy
+
+| image | CER (1) |  WER (1) | CER (2) | WER (2) |
+| ---   | ---     | ---      | ---     | ---     |
+| [1881-02-01 p. 3](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/042-7961/0099.jp2)|unusable|unusable|3.8 %|16.2 %|
+| [1881-02-01 p. 4](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/042-7961/0100.jp2)|unusable|unusable|4.6 %|16.7 %|
+| [1919-05-08 p. 3](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0462.jp2)|28.4 %|44.7 %|95.2 %|71.4 %|
+| [1944-01-03 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/046-8487/0007.jp2)|29.4 %|34.8 %|14.0 %|21.0 %|
+
+(1) Tesseract 4.0.0-alpha.20170703 \
+(2) Tesseract 4.0.0-beta.4 \
+CER Character error rate \
+WER Word error rate
+
+See [original data](https://digi.bib.uni-mannheim.de/~stweil/Reichsanzeiger/OCR-Genauigkeit/) for more details.

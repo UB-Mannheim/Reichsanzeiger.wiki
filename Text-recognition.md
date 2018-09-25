@@ -35,6 +35,10 @@ The dictionary also contains lots of confusions (B / ß, ii / ü).
 In addition, several characters were not trained and cannot be
 recognized therefore, notably the paragraph and tilde characters.
 
+### OCR of double pages
+
+- Wrong page separation (OCR does not respect page boundaries) [004-8445/0036](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/004-8445/0036.jp2) ([ocr](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170801/004-8445/0036.hocr)), see wrong text _Rudolf Lantzsch in München_.
+
 ### OCR of tables
 
 - Extremely high resource needs for Tesseract OCR [030-8471/0651](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/030-8471/0651.jp2) ([ocr](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/030-8471/0651.hocr), [best ocr](https://ub-backup.bib.uni-mannheim.de/~stweil/tesseract-4.0.0-alpha.20170915-13-g88336/030-8471/0651.hocr)), double page with large tables takes about 2600 s.

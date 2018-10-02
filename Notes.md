@@ -43,3 +43,13 @@
 ## Pages with handwritten notes
 
 - [021-8981/0005.jp2](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/021-8981/0005.jp2)
+
+
+## Pages with Antiqua script instead of Fraktur script
+
+Most text uses Fraktur, but Antiqua is used for English and French text and also in some tables with economic data.
+
+
+## Pages with special orientation
+
+- [020-7939/0307.jp2](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0307.jp2)

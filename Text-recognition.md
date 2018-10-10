@@ -52,9 +52,9 @@ recognized therefore, notably the paragraph and tilde characters.
 | [1819-03-30 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/001-9882/0068.jp2)|9.7 %|25.0 %|4.4 %|14.3 %|
 | [1881-02-01 p. 3](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/042-7961/0099.jp2)|unusable|unusable|3.8 %|16.2 %|
 | [1881-02-01 p. 4](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/042-7961/0100.jp2)|unusable|unusable|4.6 %|16.7 %|
-| [1919-05-08 p. 3](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0462.jp2)|28.4 %|44.7 %|95.2 %|71.4 %|
-| [1919-05-08 p. 4](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0462.jp2)|unusable|unusable|10.4 %|30.8 %|
-| [1919-05-08 p. 5](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0463.jp2)|unusable|unusable|10.2 %|31.5 %|
+| [1919-05-08 p. 2](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0462.jp2)|28.4 %|44.7 %|95.2 %|71.4 %|
+| [1919-05-08 p. 3](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0462.jp2)|unusable|unusable|10.4 %|30.8 %|
+| [1919-05-08 p. 4](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0463.jp2)|unusable|unusable|10.2 %|31.5 %|
 | [1921-09-22 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-8980/0264.jp2)|unusable|77.8 %|18.0 %|32.0 %|
 | [1944-01-03 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/046-8487/0007.jp2)|29.4 %|34.8 %|14.0 %|21.0 %|
 

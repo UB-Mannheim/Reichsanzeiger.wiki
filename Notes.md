@@ -42,8 +42,8 @@
 
 ## Pages with handwritten notes
 
-- [021-8981/0005.jp2](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/021-8981/0005.jp2)
-
+- [021-8981/0005](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/021-8981/0005.jp2)
+- [048-9008/0412](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/048-9008/0412.jp2)
 
 ## Pages with Antiqua script instead of Fraktur script
 

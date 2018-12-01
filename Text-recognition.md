@@ -2,13 +2,19 @@
 
 ## Technology
 
-The first complete OCR was done in July 2017 using Tesseract 4.0.0-alpha.20170703.
+The first complete OCR was done in July 2017 using Tesseract 4.0.0-alpha.20170703
+(see [results](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/)).
 That version supports text recognition by a neural network (LSTM),
 but does not use it for Fraktur, so our text recognition was based
 on a Tesseract 3 training model.
 
 New LSTM models which also support Fraktur were provided in August 2017
-and are very promising, so the next text recognition will use LSTM.
+and are very promising
+(see [results](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170801/)),
+so the next text recognition will use LSTM.
+
+This next recognition was started in December 2018 with Tesseract 4.0.0, see the preliminary
+[results](https://ub-backup.bib.uni-mannheim.de/tesseract-4.0.0-20181201/).
 
 ## Known OCR and scan problems
 

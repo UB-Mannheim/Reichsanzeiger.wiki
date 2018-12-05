@@ -51,6 +51,10 @@ recognized therefore, notably the paragraph and tilde characters.
 
 - Wrong table decomposition (OCR does not respect table columns) [167-9449/0015](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/167-9449/0015.jp2) ([ocr](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/167-9449/0015.hocr), [best ocr](https://ub-backup.bib.uni-mannheim.de/~stweil/tesseract-4.0.0-alpha.20170915-13-g88336/167-9449/0015.hocr)), see wrong text _Gebiet des Generalgouvernements Türkei_.
 
+### Layout recognition
+
+- Column separation failed [022-9903/0526](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/022-9903/0526.jp2).
+
 ## Accuracy
 
 | image | CER (1) |  WER (1) | CER (2) | WER (2) |

@@ -7,6 +7,10 @@
 - [020-7939/0064](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0064.jp2) and [020-7939/0065](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0065.jp2)
 - [002-8443/0740](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8443/0740.jp2) and [002-8443/0741](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8443/0741.jp2), [002-8443/0742](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8443/0742.jp2)
 
+## Duplicate scans in different issues
+
+- 1919 Nr. 13 [001-8961/0111](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/001-8961/0111.jp2) and 1919 Nr. 21 [001-8961/0122](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/001-8961/0122.jp2)
+
 ## Incomplete issues
 
 - 1888 / 66 (starts with Beilage)

@@ -54,3 +54,8 @@ Most text uses Fraktur, but Antiqua is used for English and French text and also
 ## Pages with special orientation
 
 - [020-7939/0307.jp2](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0307.jp2)
+
+
+## Pages with non German texts
+
+- [018-9899/0589](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/018-9899/0589.jp2) German text with parts in English and French

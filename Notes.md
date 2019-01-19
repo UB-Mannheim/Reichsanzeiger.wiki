@@ -55,9 +55,13 @@
 Most text uses Fraktur, but Antiqua is used for English and French text and also in some tables with economic data.
 
 
+## Kinked pages (incomplete text)
+
+- [066-9947/0207](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/066-9947/0207.jp2)
+
 ## Pages with special orientation
 
-- [020-7939/0307.jp2](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0307.jp2)
+- [020-7939/0307](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-7939/0307.jp2)
 
 
 ## Pages with non German texts

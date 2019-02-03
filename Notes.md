@@ -15,6 +15,9 @@
 
 - 1888 / 66 (starts with Beilage)
 
+## Issues split on different microfilms
+
+- 1872 / 101 [006-7925/0367](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/006-7925/0367.jp2) continues at [007-7926/0005](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/007-7926/0005.jp2)
 
 ## Bad scans
 

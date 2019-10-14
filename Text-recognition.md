@@ -59,8 +59,8 @@ recognized therefore, notably the paragraph and tilde characters.
 
 ## Accuracy
 
-| image | CER (1) |  WER (1) | CER (2) | WER (2) |
-| ---   | ---     | ---      | ---     | ---     |
+| image | CER (1) |  WER (1) | CER (2) | WER (2) | CER (3) |
+| ---   | ---     | ---      | ---     | ---     | ---     |
 | [1819-03-30 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/001-9882/0068.jp2)|9.7 %|25.0 %|4.4 %|14.3 %|
 | [1881-02-01 p. 3](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/042-7961/0099.jp2)|unusable|unusable|3.8 %|16.2 %|
 | [1881-02-01 p. 4](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/042-7961/0100.jp2)|unusable|unusable|4.6 %|16.7 %|
@@ -68,10 +68,11 @@ recognized therefore, notably the paragraph and tilde characters.
 | [1919-05-08 p. 3](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0462.jp2)|unusable|unusable|10.4 %|30.8 %|
 | [1919-05-08 p. 4](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/002-8962/0463.jp2)|unusable|unusable|10.2 %|31.5 %|
 | [1921-09-22 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/020-8980/0264.jp2)|unusable|77.8 %|18.0 %|32.0 %|
-| [1944-01-03 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/046-8487/0007.jp2)|29.4 %|34.8 %|14.0 %|21.0 %|
+| [1944-01-03 p. 1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/046-8487/0007.jp2)|29.4 %|34.8 %|14.0 %|21.0 %|12.0 %|
 
-(1) Tesseract 4.0.0-alpha.20170703 \
-(2) Tesseract 4.0.0-beta.4
+(1) Tesseract 4.0.0-alpha.20170703, script/Fraktur \
+(2) Tesseract 4.0.0-beta.4, script/Fraktur \
+(3) Tesseract 4.0.0, Fraktur_5000000 + voting
 
 CER = Character error rate \
 WER = Word error rate \

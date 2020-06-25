@@ -78,4 +78,4 @@ CER = Character error rate \
 WER = Word error rate \
 accuracy = 100 % - (error rate)
 
-The accuracy was measures using the [ocr-evaluation-tools](https://github.com/ryanfb/ancientgreekocr-ocr-evaluation-tools). Please note that the ground truth was created manually and is know to contain errors, too. So in some cases Tesseract is right and the ground truth is wrong. That implies that the real error rates of Tesseract are a little bit lower. See [original data](https://digi.bib.uni-mannheim.de/~stweil/Reichsanzeiger/OCR-Genauigkeit/) for more details.
+The accuracy was measures using the [ocr-evaluation-tools](https://github.com/ryanfb/ancientgreekocr-ocr-evaluation-tools). Please note that the ground truth was created manually and is known to contain errors, too. So in some cases Tesseract is right and the ground truth is wrong. That implies that the real error rates of Tesseract are a little bit lower. See [original data](https://digi.bib.uni-mannheim.de/~stweil/Reichsanzeiger/OCR-Genauigkeit/) for more details.

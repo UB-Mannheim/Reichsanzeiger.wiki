@@ -8,6 +8,12 @@ The [digital edition of the Reichsanzeiger](https://digi.bib.uni-mannheim.de/per
 
 Here we inform about changes in the digital presentation.
 
+### 2020-11-21
+The years [1828](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ausgaben/1828) and [1829](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ausgaben/1829) are now completed by paperscans.
+
+### 2020-11-18
+For most issues the date is now shown.
+
 ### 2018-06-11
 FESS had a configuration value which told it to delete an index older than 300 days. So it did now. That means it is currently building a new index. Until that process is finished, search results from the FESS search will be incomplete.
 

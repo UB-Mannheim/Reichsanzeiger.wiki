@@ -21,6 +21,8 @@ Die OCR-Ergebnisse liegen im freien Format hOCR (in HTML beschriebene OCR-Ergebn
 
 ### Links
 
+* Coding da Vinci Baden-Württemberg 2022 – https://codingdavinci.de/de/events/baden-wuerttemberg-2022
+   * Datenportal – https://codingdavinci.de/daten/deutscher-reichsanzeiger-und-preussischer-staatsanzeiger
 * Beschreibung und Einstieg – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/
 * Datensatz – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/
 * UB Mannheim – https://www.bib.uni-mannheim.de/

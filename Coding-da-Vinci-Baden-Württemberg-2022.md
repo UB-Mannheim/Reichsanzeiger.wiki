@@ -25,4 +25,11 @@ Die OCR-Ergebnisse liegen im freien Format hOCR (in HTML beschriebene OCR-Ergebn
    * Datenportal – https://codingdavinci.de/daten/deutscher-reichsanzeiger-und-preussischer-staatsanzeiger
 * Beschreibung und Einstieg – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/
 * Datensatz – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/
+   * OCR-Ergebnisse im hOCR-Format
+      * erzeugt 2017 mit Tesseract 3 (vollständig, 288 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-3.x/
+      * erzeugt 2017 mit Tesseract 4 (vollständig, 237 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/
+      * erzeugt 2018 mit Tesseract 4 (vollständig, 229 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/
+      * erzeugt 2021 mit Tesseract 5 (vollständig, 229 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-5.0.0-20211201/
+   * OCR-Ergebnisse im ABBYY-Format (Auswahl, 65 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/abbyy/abbyy/
+   * OCR-Ergebnisse im ALTO-Format (Auswahl, 102 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/abbyy/alto/
 * UB Mannheim – https://www.bib.uni-mannheim.de/

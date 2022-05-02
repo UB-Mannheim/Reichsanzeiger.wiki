@@ -19,11 +19,22 @@ Der Datensatz umfasst fast 2 Millionen Dateien / rund 1,2 TB Daten von insgesamt
 
 Die OCR-Ergebnisse liegen im freien Format hOCR (in HTML beschriebene OCR-Ergebnisse) vor und lassen sich direkt mit den zugehörigen Digitalisaten (Seitenscans) verknüpfen, die ebenfalls frei abrufbar sind.
 
+### Tipps zum Datenverarbeitung
+
+#### Download
+
+Die OCR-Daten im Format hOCR lassen sich beispielsweise mit dem Kommandozeilenprogramm `wget` herunterladen. Für die neuesten OCR-Ergebnisse (siehe Link unten) ist das entsprechende Kommando
+
+    wget -m -np https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-5.0.0-20211201/
+
+Dafür braucht man viel Speicherplatz, hier beispielsweise rund 230 GB!
+
 ### Links
 
 * Coding da Vinci Baden-Württemberg 2022 – https://codingdavinci.de/de/events/baden-wuerttemberg-2022
    * Datenportal – https://codingdavinci.de/daten/deutscher-reichsanzeiger-und-preussischer-staatsanzeiger
 * Beschreibung und Einstieg – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/
+* Volltextsuche für die gesamte Zeitung – https://digi.bib.uni-mannheim.de/fess/
 * Datensatz – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/
    * OCR-Ergebnisse im hOCR-Format
       * erzeugt 2017 mit Tesseract 3 (vollständig, 288 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-3.x/

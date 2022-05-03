@@ -17,15 +17,15 @@ Denkbare Anwendungsbeispiele:
 
 Der Datensatz umfasst fast 2 Millionen Dateien / rund 1,2 TB Daten von insgesamt 8 OCR-Läufen (davon drei komplett). Beschränkt man sich auf einen OCR-Lauf, sind es rund 370000 Dateien / 229 GB Daten. Je nach gewünschter Anwendung wird nur eine Teilmenge davon benötigt, beispielsweise nur bestimmte Jahrgänge oder nur Ausgaben mit Warenzeichen.
 
-Alle gescannten Seiten bzw. Doppelseiten sind im Format JPEG 2000 verfügbar. Zusätzlich können sie über einen Image Server im JPEG-Format – wahlweise auch als Ausschnitt – abgerufen werden.
+Alle gescannten Seiten bzw. Doppelseiten sind im Format [JPEG 2000](https://de.wikipedia.org/wiki/JPEG_2000) verfügbar. Zusätzlich können sie über einen Image Server im [JPEG-Format](https://de.wikipedia.org/wiki/JPEG) – wahlweise auch als Ausschnitt – abgerufen werden.
 
-Die OCR-Ergebnisse liegen im freien Format hOCR (in HTML beschriebene OCR-Ergebnisse) vor und lassen sich direkt mit den zugehörigen Digitalisaten (Seitenscans) verknüpfen, die ebenfalls frei abrufbar sind.
+Die OCR-Ergebnisse liegen im freien Format [hOCR](https://de.wikipedia.org/wiki/HOCR_(Standard)) (in HTML beschriebene OCR-Ergebnisse) vor und lassen sich direkt mit den zugehörigen Digitalisaten (Seitenscans) verknüpfen, die ebenfalls frei abrufbar sind.
 
 ### Tipps zum Datenverarbeitung
 
 #### Download
 
-Die OCR-Daten im Format hOCR lassen sich beispielsweise mit dem Kommandozeilenprogramm `wget` herunterladen. Für die neuesten OCR-Ergebnisse (siehe Link unten) ist das entsprechende Kommando
+Die OCR-Daten im Format hOCR lassen sich beispielsweise mit dem Kommandozeilenprogramm [`wget`](https://de.wikipedia.org/wiki/Wget) herunterladen. Für die neuesten OCR-Ergebnisse (siehe Link unten) ist das entsprechende Kommando
 
     wget -m -np https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-5.0.0-20211201/
 

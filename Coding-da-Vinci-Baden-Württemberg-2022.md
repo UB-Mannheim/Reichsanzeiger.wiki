@@ -33,7 +33,7 @@ Die vollständigen Bilder in maximaler Qualität liegen im Format JPEG-2000 vor 
 
 Weitere Möglichkeiten des dabei verwendeten Protokolls ([Internet Imaging Protocol](https://en.wikipedia.org/wiki/Internet_Imaging_Protocol)) findet man in der entsprechenden [Dokumentation](https://iipimage.sourceforge.io/documentation/protocol/).
 
-Ebenfalls möglich ist ein Abruf mit dem verbreiteten Protokoll IIIF ([https://de.wikipedia.org/wiki/International_Image_Interoperability_Framework](International Image Interoperability Framework)), siehe [Dokumentation](https://iipimage.sourceforge.io/documentation/iiif/).
+Ebenfalls möglich ist ein Abruf mit dem verbreiteten Protokoll IIIF ([International Image Interoperability Framework](https://de.wikipedia.org/wiki/International_Image_Interoperability_Framework)), siehe [Dokumentation](https://iipimage.sourceforge.io/documentation/iiif/).
 
 * Bildausschnitt im JPEG-Format – https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?IIIF=/reichsanzeiger/film/127-9533/0198.jp2/5200,2650,860,1400/240,/0/default.jpg<br>![Bildausschnitt](https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?IIIF=/reichsanzeiger/film/127-9533/0198.jp2/5200,2650,860,1400/240,/0/default.jpg)
 

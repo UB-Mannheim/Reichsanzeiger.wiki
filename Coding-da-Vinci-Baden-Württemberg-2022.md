@@ -52,6 +52,8 @@ Die vollständigen Bilder in maximaler Qualität liegen im Format JPEG-2000 vor 
 
 * komplettes Bild als JPEG-Datei in voller Größe – https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&CVT=jpeg
 * komplettes Bild im JPEG-Format mit Angabe der gewünschten Breite – https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&WID=240&CVT=jpeg<br>![Bildbeispiel](https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&WID=240&CVT=jpeg)
+* gleiches Bild in der Online-Anzeige – https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/127-9533/0198.jp2
+* alternative Online-Anzeige – https://digi.bib.uni-mannheim.de/viewer2/reichsanzeiger/film/127-9533/0198.jp2
 * Bildausschnitt im JPEG-Format – https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&RGN=0.75,0.8,0.1,0.09&WID=240&CVT=jpeg<br>![Bildbeispiel](https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&RGN=0.75,0.8,0.1,0.09&WID=240&CVT=jpeg)
 
 Weitere Möglichkeiten des dabei verwendeten Protokolls ([Internet Imaging Protocol](https://en.wikipedia.org/wiki/Internet_Imaging_Protocol)) findet man in der entsprechenden [Dokumentation](https://iipimage.sourceforge.io/documentation/protocol/).

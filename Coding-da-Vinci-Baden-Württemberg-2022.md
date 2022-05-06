@@ -48,19 +48,20 @@ Denkbare Anwendungsbeispiele:
 
 #### Download Bilder (Digitalisate, Seitenscans)
 
-Die vollständigen Bilder in maximaler Qualität liegen im Format JPEG-2000 vor (siehe Link unten). Je nach Anwendung ist es aber gar nicht notwendig, diese sehr großen Dateien herunterzuladen: alle Bilder lassen sich auch über einen Image-Server ganz oder auszugsweise in wählbarer Auflösung abrufen. Beispiele:
+Die vollständigen Bilder in maximaler Qualität liegen im Format JPEG-2000 vor (siehe Link unten). Je nach Anwendung ist es aber gar nicht notwendig, diese sehr großen Dateien herunterzuladen: alle Bilder lassen sich auch über einen Image-Server ganz oder auszugsweise in wählbarer Auflösung abrufen. Beispiele für die Warenzeichenbeilage vom 11. Juli 1913:
 
 * komplettes Bild als JPEG-Datei in voller Größe – https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&CVT=jpeg
 * komplettes Bild im JPEG-Format mit Angabe der gewünschten Breite – https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&WID=240&CVT=jpeg<br>![Bildbeispiel](https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&WID=240&CVT=jpeg)
-* gleiches Bild in der Online-Anzeige – https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/127-9533/0198.jp2
+* Online-Anzeige – https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/127-9533/0198.jp2
 * alternative Online-Anzeige – https://digi.bib.uni-mannheim.de/viewer2/reichsanzeiger/film/127-9533/0198.jp2
+* Downloadlink für JPEG-2000-Datei – https://ub-backup.bib.uni-mannheim.de/reichsanzeiger/film/127-9533/0198.jp2
 * Bildausschnitt im JPEG-Format – https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&RGN=0.75,0.8,0.1,0.09&WID=240&CVT=jpeg<br>![Bildbeispiel](https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?FIF=/reichsanzeiger/film/127-9533/0198.jp2&RGN=0.75,0.8,0.1,0.09&WID=240&CVT=jpeg)
 
 Weitere Möglichkeiten des dabei verwendeten Protokolls ([Internet Imaging Protocol](https://en.wikipedia.org/wiki/Internet_Imaging_Protocol)) findet man in der entsprechenden [Dokumentation](https://iipimage.sourceforge.io/documentation/protocol/).
 
 Ebenfalls möglich ist ein Abruf mit dem verbreiteten Protokoll IIIF ([International Image Interoperability Framework](https://de.wikipedia.org/wiki/International_Image_Interoperability_Framework)), siehe [Dokumentation](https://iipimage.sourceforge.io/documentation/iiif/).
 
-* Bildausschnitt im JPEG-Format – https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?IIIF=/reichsanzeiger/film/127-9533/0198.jp2/5200,2650,860,1400/240,/0/default.jpg<br>![Bildausschnitt](https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?IIIF=/reichsanzeiger/film/127-9533/0198.jp2/5200,2650,860,1400/240,/0/default.jpg)
+* Bildausschnitte im JPEG-Format –<br>https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?IIIF=/reichsanzeiger/film/127-9533/0198.jp2/5200,2650,860,1400/240,/0/default.jpg<br>https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?IIIF=/reichsanzeiger/film/127-9533/0198.jp2/8600,900,860,1400/240,/0/default.jpg<br>![Bildausschnitt](https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?IIIF=/reichsanzeiger/film/127-9533/0198.jp2/5200,2650,860,1400/240,/0/default.jpg)![Bildausschnitt](https://digi.bib.uni-mannheim.de/reichsanzeiger.fcgi?IIIF=/reichsanzeiger/film/127-9533/0198.jp2/8600,900,860,1400/240,/0/default.jpg)
 
 #### Download OCR-Daten
 

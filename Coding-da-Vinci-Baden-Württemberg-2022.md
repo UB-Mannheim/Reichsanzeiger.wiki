@@ -6,7 +6,7 @@ Die UB Mannheim stellt online die Scans und per OCR erzeugte Volltexte für mehr
 Als Staatszeitung war diese Zeitung amtliches Verkündungsblatt zunächst für das Königreich Preußen, ab 1871 dann auch für das gesamte Deutsche Reich.
 
 <div align="center">
-<a href="https://www.youtube.com/watch?v=JlkjcSvycS">
+<a href="https://youtu.be/JlkjcSvycSg">
 <img src="https://img.youtube.com/vi/JlkjcSvycSg/0.jpg" alt="Video: CdV BW 2022: UB Mannheim | Deutscher Reichsanzeiger und Preußischer Staatsanzeiger" style="width:20%;">
 </a>
 </div>

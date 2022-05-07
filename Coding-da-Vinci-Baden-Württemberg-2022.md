@@ -5,6 +5,12 @@
 Die UB Mannheim stellt online die Scans und per OCR erzeugte Volltexte für mehr als 700000 Seiten der Zeitung „Deutscher Reichsanzeiger und Preußischer Staatsanzeiger“ aus dem Erscheinungszeitraum 1819 bis 1945 unter der freien Lizenz Public Domain Mark 1.0 bereit.
 Als Staatszeitung war diese Zeitung amtliches Verkündungsblatt zunächst für das Königreich Preußen, ab 1871 dann auch für das gesamte Deutsche Reich.
 
+<div align="center">
+<a href="https://www.youtube.com/watch?v=JlkjcSvycS">
+<img src="https://img.youtube.com/vi/JlkjcSvycSg/0.jpg" alt="Video: CdV BW 2022: UB Mannheim | Deutscher Reichsanzeiger und Preußischer Staatsanzeiger" style="width:20%;">
+</a>
+</div>
+
 Der Datensatz umfasst fast 2 Millionen Dateien / rund 1,2 TB Daten von insgesamt 8 OCR-Läufen (davon drei komplett). Beschränkt man sich auf einen OCR-Lauf, sind es rund 370000 Dateien / 229 GB Daten. Je nach gewünschter Anwendung wird nur eine Teilmenge davon benötigt, beispielsweise nur bestimmte Jahrgänge oder nur Ausgaben mit Warenzeichen.
 
 Alle gescannten Seiten bzw. Doppelseiten sind im Format [JPEG 2000](https://de.wikipedia.org/wiki/JPEG_2000) verfügbar. Zusätzlich können sie über einen Image Server im [JPEG-Format](https://de.wikipedia.org/wiki/JPEG) – wahlweise auch als Ausschnitt – abgerufen werden.

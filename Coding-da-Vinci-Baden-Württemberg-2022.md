@@ -77,12 +77,19 @@ Die OCR-Daten im Format hOCR lassen sich beispielsweise mit dem Kommandozeilenpr
 
 Dafür braucht man viel Speicherplatz, hier beispielsweise rund 230 GB!
 
+#### API für Suche
+
+Für die Volltextdatenbank gibt es ein frei zugängliches API über das Suchfrontend Fess. Beispiel-URL: https://digi.bib.uni-mannheim.de/fess/json/?q=Mannheim.
+
+Fess verwendet ElasticSearch, das per ElasticSearch API auch direkt angesprochen werden kann. Das ElasticSearch API ist aus dem Internet nicht direkt ansprechbar, kann aber nach Vereinbarung individuell zugänglich gemacht werden.
+
 ### Links
 
 * Coding da Vinci Baden-Württemberg 2022 – https://codingdavinci.de/de/events/baden-wuerttemberg-2022
    * Datenportal – https://codingdavinci.de/daten/deutscher-reichsanzeiger-und-preussischer-staatsanzeiger
 * Beschreibung und Einstieg – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/
 * Volltextsuche für die gesamte Zeitung – https://digi.bib.uni-mannheim.de/fess/
+* Dokumentation Fess Search API – https://fess.codelibs.org/14.1/api/api-search.html
 * Datensatz – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/
    * Scans der (Doppel-)Seiten
       * Originale im JPEG-2000-Format (12 TB) –  https://ub-backup.bib.uni-mannheim.de/reichsanzeiger/

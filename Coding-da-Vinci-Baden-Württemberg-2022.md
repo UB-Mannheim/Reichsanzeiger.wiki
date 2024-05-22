@@ -101,3 +101,5 @@ Fess verwendet ElasticSearch, das per ElasticSearch API auch direkt angesprochen
    * OCR-Ergebnisse im ABBYY-Format (Auswahl, 65 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/abbyy/abbyy/
    * OCR-Ergebnisse im ALTO-Format (Auswahl, 102 GB) – https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/abbyy/alto/
 * UB Mannheim – https://www.bib.uni-mannheim.de/
+* CdV-Projekt ansight – https://codingdavinci.de/de/projekte/ansights
+   * https://github.com/joelosw/ansights

@@ -44,8 +44,18 @@ While the initial step of getting the page images only takes a few seconds, the 
 984inputs+238656outputs (81major+12623008minor)pagefaults 0swaps
 ```
 
+A 2nd run was a little bit faster (total computation time 1909 s or 31:49 min):
+```
+1618.09user 290.89system 26:17.10elapsed 121%CPU (0avgtext+0avgdata 3915736maxresident)k
+0inputs+236896outputs (0major+6837265minor)pagefaults 0swaps
+```
+
 The final step [failed with an error](https://github.com/OCR-D/ocrd_fileformat/issues/59) and no ALTO XML files were produced.
-This could be fixed by adding a parameter `-P script-args '--no-check-border'`. The duration is about 1 minute for all pages, but it takes a surprisingly high total computation time of 15:15 minutes.
+This could be fixed by adding a parameter `-P script-args '--no-check-border'`. The duration is about 1 minute for all pages, but it takes a surprisingly high total computation time of 15:15 min. This is caused by excessive parallel computing. A 2nd run had a total computation time of 963 s or 16:03 min:
+```
+284.46user 678.53system 0:51.51elapsed 1869%CPU (0avgtext+0avgdata 175704maxresident)k
+0inputs+95904outputs (81major+5770573minor)pagefaults 0swaps
+```
 
 ## Minimal Tesseract workflow
 
@@ -60,8 +70,11 @@ Duration and total computation time are equal, namely 1188 seconds or 19:48 minu
 0inputs+43776outputs (0major+1506053minor)pagefaults 0swaps
 ```
 
-The similar processing in OCR-D required 2776 seconds total computation time which is 234 % of the Tesseract time.
-So OCR-D requires more than twice as long as Tesseract even with its fastest processing.
+The similar processing in OCR-D required 1909 or 2776 s total computation time which is 161 or 234 % of the Tesseract time.
+So even the fastest processing with OCR-D can only process a single page where Tesseract can px.
+
+While OCR-D used up to 3915736 KiB memory, Tesseract only used 473152 KiB.
+That means OCR-D requires more than 8x of maximum memory compared to Tesseract.
 
 ## Known OCR and scan problems
 

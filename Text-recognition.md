@@ -38,7 +38,7 @@ time ocrd-tesserocr-recognize -I DEFAULT -O PAGE_GERMAN_PRINT -P segmentation_le
 time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto" -P script-args '--no-check-border'
 ```
 
-While the initial step of getting the page images only takes a few seconds, the text recognition takes much time, here about 27 minutes for 52 pages:
+While the initial step of getting the page images only takes a few seconds, the text recognition takes much time, here about 27 minutes for 52 pages. The total computation time is 2776 seconds or 46:16 minutes:
 ```
 1881.76user 894.55system 27:15.93elapsed 169%CPU (0avgtext+0avgdata 3936800maxresident)k
 984inputs+238656outputs (81major+12623008minor)pagefaults 0swaps
@@ -46,6 +46,22 @@ While the initial step of getting the page images only takes a few seconds, the 
 
 The final step [failed with an error](https://github.com/OCR-D/ocrd_fileformat/issues/59) and no ALTO XML files were produced.
 This could be fixed by adding a parameter `-P script-args '--no-check-border'`. The duration is about 1 minute for all pages, but it takes a surprisingly high total computation time of 15:15 minutes.
+
+## Minimal Tesseract workflow
+
+```
+# Run segmentation and OCR and produce ALTO and text files.
+for image in *.jpg; do echo tesseract $image ocr/${image/.jpg/} -l german_print alto txt; done 
+```
+
+Duration and total computation time are equal, namely 1188 seconds or 19:48 minutes:
+```
+1182.77user 4.75system 19:47.59elapsed 99%CPU (0avgtext+0avgdata 473152maxresident)k
+0inputs+43776outputs (0major+1506053minor)pagefaults 0swaps
+```
+
+The similar processing in OCR-D required 2776 seconds total computation time which is 234 % of the Tesseract time.
+So OCR-D requires more than twice as long as Tesseract even with its fastest processing.
 
 ## Known OCR and scan problems
 

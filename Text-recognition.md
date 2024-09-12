@@ -16,6 +16,35 @@ so the next text recognition will use LSTM.
 This next recognition was started in December 2018 with Tesseract 4.0.0, see the preliminary
 [results](https://ub-backup.bib.uni-mannheim.de/tesseract-4.0.0-20181201/).
 
+In DFG funded projects improved text recognition models were trained for Tesseract and kraken.
+These models were used for the latest experimental and production OCR runs.
+ 
+## Text recognition with OCR-D
+
+OCR-D technology was tested with one of the very latest models from UB Mannheim
+[german_print_20.traineddata](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/tesseract/german_print/20240103/tessdata_fast/german_print_20.traineddata) was created in January 2024.
+
+### Minimal OCR-D workflow
+
+```
+# Create a local workspace with all best resolution images for a newspaper issue (here: 1900-01-02).
+ocrd workspace clone -a -q DEFAULT https://digi.bib.uni-mannheim.de/periodika/fileadmin/data/DeutReunP_856399094_19000102/DeutReunP_856399094_19000102.xml
+
+# Run segmentation and OCR and produce ALTO files which are required for the presentation.
+time ocrd-tesserocr-recognize -I DEFAULT -O PAGE_GERMAN_PRINT -P segmentation_level region -P textequiv_level word -P find_tables true -P model german_print
+
+# Convert the PAGE XML output from the previous step into ALTO XML files.
+ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto"
+```
+
+While the initial step of getting the page images only takes a few seconds, the text recognition takes much time, here about 27 minutes for 52 pages:
+```
+1881.76user 894.55system 27:15.93elapsed 169%CPU (0avgtext+0avgdata 3936800maxresident)k
+984inputs+238656outputs (81major+12623008minor)pagefaults 0swaps
+```
+
+The final step [failed with an error](https://github.com/OCR-D/ocrd_fileformat/issues/59) and no ALTO XML files were produced.
+
 ## Known OCR and scan problems
 
 - High contrast [142-9550/0471](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/142-9550/0471.jp2) ([ocr](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ocr/film/tesseract-4.0.0-alpha.20170703/142-9550/0471.hocr), [best ocr](https://ub-backup.bib.uni-mannheim.de/~stweil/tesseract-4.0.0-alpha.20170915-13-g88336/142-9550/0471.hocr)), left side very light, right side light / dark.

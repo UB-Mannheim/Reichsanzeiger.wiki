@@ -22,7 +22,7 @@ These models were used for the latest experimental and production OCR runs.
 ## Text recognition with OCR-D
 
 OCR-D technology was tested with one of the very latest models from UB Mannheim
-[german_print_20.traineddata](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/tesseract/german_print/20240103/tessdata_fast/german_print_20.traineddata) was created in January 2024.
+[german_print_20.traineddata](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/tesseract/german_print/20240103/tessdata_fast/german_print_20.traineddata) (2024/01).
 
 ### Minimal OCR-D workflow
 

@@ -57,6 +57,26 @@ This could be fixed by adding a parameter `-P script-args '--no-check-border'`. 
 0inputs+95904outputs (81major+5770573minor)pagefaults 0swaps
 ```
 
+### OCR-D workflow for slower processors
+
+```
+time ocrd process \
+  "cis-ocropy-binarize -I DEFAULT -O OCR-D-BIN" \
+  "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
+  "skimage-denoise -I OCR-D-CROP -O OCR-D-BIN-DENOISE -P level-of-operation page" \
+  "tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page" \
+  "tesserocr-segment -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG -P shrink_polygons true" \
+  "cis-ocropy-dewarp -I OCR-D-SEG -O OCR-D-SEG-DEWARP" \
+  "tesserocr-recognize -I OCR-D-SEG-DEWARP -O OCRD_SLOWER_PROCESSOR -P textequiv_level glyph -P overwrite_segments true -P model german_print"
+```
+
+This workflow [fails in the last step (text recognition)](https://github.com/OCR-D/ocrd_all/issues/450) after running 3:31:50 hours.
+The total computation time is 18552 s or 5:09:12 h, peak memory usage is 8765644 KiB:
+```
+13658.20user 4893.78system 3:31:50elapsed 145%CPU (0avgtext+0avgdata 8765644maxresident)k
+60952inputs+3116224outputs (23major+35608871minor)pagefaults 0swaps
+```
+
 ## Minimal Tesseract workflow
 
 ```
@@ -71,7 +91,7 @@ Duration and total computation time are equal, namely 1188 seconds or 19:48 minu
 ```
 
 The similar processing in OCR-D required 1909 or 2776 s total computation time which is 161 or 234 % of the Tesseract time.
-So even the fastest processing with OCR-D can only process a single page where Tesseract can px.
+So even the fastest processing with OCR-D can only process a single page where Tesseract can process two.
 
 While OCR-D used up to 3915736 KiB memory, Tesseract only used 473152 KiB.
 That means OCR-D requires more than 8x of maximum memory compared to Tesseract.

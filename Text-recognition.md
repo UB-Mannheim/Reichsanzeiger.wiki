@@ -24,12 +24,17 @@ These models were used for the latest experimental and production OCR runs.
 OCR-D technology was tested with one of the very latest models from UB Mannheim
 [german_print_20.traineddata](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/tesseract/german_print/20240103/tessdata_fast/german_print_20.traineddata) (2024/01).
 
-### Minimal OCR-D workflow
+### Prepare a local workspace for a single newspaper issue
 
+This initial step of getting the page images only takes a few seconds on hosts with a fast internet connection: 
 ```
 # Create a local workspace with all best resolution images for a newspaper issue (here: 1900-01-02).
 ocrd workspace clone -a -q DEFAULT https://digi.bib.uni-mannheim.de/periodika/fileadmin/data/DeutReunP_856399094_19000102/DeutReunP_856399094_19000102.xml
+```
 
+### Minimal OCR-D workflow
+
+```
 # Run segmentation and OCR and produce ALTO files which are required for the presentation.
 time ocrd-tesserocr-recognize -I DEFAULT -O PAGE_GERMAN_PRINT -P segmentation_level region -P textequiv_level word -P find_tables true -P model german_print
 
@@ -38,7 +43,7 @@ time ocrd-tesserocr-recognize -I DEFAULT -O PAGE_GERMAN_PRINT -P segmentation_le
 time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto" -P script-args '--no-check-border'
 ```
 
-While the initial step of getting the page images only takes a few seconds, the text recognition takes much time, here about 27 minutes for 52 pages. The total computation time is 2776 seconds or 46:16 minutes:
+The text recognition takes much time, here about 27 minutes for 52 pages. The total computation time is 2776 seconds or 46:16 minutes:
 ```
 1881.76user 894.55system 27:15.93elapsed 169%CPU (0avgtext+0avgdata 3936800maxresident)k
 984inputs+238656outputs (81major+12623008minor)pagefaults 0swaps

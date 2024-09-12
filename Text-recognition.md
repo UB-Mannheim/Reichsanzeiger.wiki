@@ -34,7 +34,8 @@ ocrd workspace clone -a -q DEFAULT https://digi.bib.uni-mannheim.de/periodika/fi
 time ocrd-tesserocr-recognize -I DEFAULT -O PAGE_GERMAN_PRINT -P segmentation_level region -P textequiv_level word -P find_tables true -P model german_print
 
 # Convert the PAGE XML output from the previous step into ALTO XML files.
-ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto"
+# time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto"
+time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto" -P script-args '--no-check-border'
 ```
 
 While the initial step of getting the page images only takes a few seconds, the text recognition takes much time, here about 27 minutes for 52 pages:
@@ -44,6 +45,7 @@ While the initial step of getting the page images only takes a few seconds, the 
 ```
 
 The final step [failed with an error](https://github.com/OCR-D/ocrd_fileformat/issues/59) and no ALTO XML files were produced.
+This could be fixed by adding a parameter `-P script-args '--no-check-border'`. The duration is about 1 minute for all pages, but it takes a surprisingly high total computation time of 15:15 minutes.
 
 ## Known OCR and scan problems
 

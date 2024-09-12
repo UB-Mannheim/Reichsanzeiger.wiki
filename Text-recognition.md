@@ -37,10 +37,6 @@ ocrd workspace clone -a -q DEFAULT https://digi.bib.uni-mannheim.de/periodika/fi
 ```
 # Run segmentation and OCR and produce ALTO files which are required for the presentation.
 time ocrd-tesserocr-recognize -I DEFAULT -O PAGE_GERMAN_PRINT -P segmentation_level region -P textequiv_level word -P find_tables true -P model german_print
-
-# Convert the PAGE XML output from the previous step into ALTO XML files.
-# time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto"
-time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto" -P script-args '--no-check-border'
 ```
 
 The text recognition takes much time, here about 27 minutes for 52 pages. The total computation time is 2776 seconds or 46:16 minutes:
@@ -53,6 +49,13 @@ A 2nd run was a little bit faster (total computation time 1909 s or 31:49 min):
 ```
 1618.09user 290.89system 26:17.10elapsed 121%CPU (0avgtext+0avgdata 3915736maxresident)k
 0inputs+236896outputs (0major+6837265minor)pagefaults 0swaps
+```
+
+### Create ALTO XML from PAGE XML
+```
+# Convert the PAGE XML output from the previous step into ALTO XML files.
+# time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto"
+time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto" -P script-args '--no-check-border'
 ```
 
 The final step [failed with an error](https://github.com/OCR-D/ocrd_fileformat/issues/59) and no ALTO XML files were produced.

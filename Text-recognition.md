@@ -24,6 +24,12 @@ These models were used for the latest experimental and production OCR runs.
 OCR-D technology was tested with one of the very latest models from UB Mannheim
 [german_print_20.traineddata](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/tesseract/german_print/20240103/tessdata_fast/german_print_20.traineddata) (2024/01).
 
+OCR-D allows many different OCR workflows, but basically each of them has some common steps:
+
+* Prepare a local workspace for a single newspaper issue
+* Run segmentation and text recognition (and optionally additional OCR-D processors)
+* Create ALTO XML from PAGE XML
+
 ### Prepare a local workspace for a single newspaper issue
 
 This initial step of getting the page images only takes a few seconds on hosts with a fast internet connection: 
@@ -32,10 +38,12 @@ This initial step of getting the page images only takes a few seconds on hosts w
 ocrd workspace clone -a -q DEFAULT https://digi.bib.uni-mannheim.de/periodika/fileadmin/data/DeutReunP_856399094_19000102/DeutReunP_856399094_19000102.xml
 ```
 
-### Minimal OCR-D workflow
+### Run segmentation and text recognition (and optionally additional OCR-D processors)
+
+#### Minimal OCR-D workflow
 
 ```
-# Run segmentation and OCR and produce ALTO files which are required for the presentation.
+# Run segmentation and OCR.
 time ocrd-tesserocr-recognize -I DEFAULT -O PAGE_GERMAN_PRINT -P segmentation_level region -P textequiv_level word -P find_tables true -P model german_print
 ```
 
@@ -51,21 +59,7 @@ A 2nd run was a little bit faster (total computation time 1909 s or 31:49 min):
 0inputs+236896outputs (0major+6837265minor)pagefaults 0swaps
 ```
 
-### Create ALTO XML from PAGE XML
-```
-# Convert the PAGE XML output from the previous step into ALTO XML files.
-# time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto"
-time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto" -P script-args '--no-check-border'
-```
-
-The final step [failed with an error](https://github.com/OCR-D/ocrd_fileformat/issues/59) and no ALTO XML files were produced.
-This could be fixed by adding a parameter `-P script-args '--no-check-border'`. The duration is about 1 minute for all pages, but it takes a surprisingly high total computation time of 15:15 min. This is caused by excessive parallel computing. A 2nd run had a total computation time of 963 s or 16:03 min:
-```
-284.46user 678.53system 0:51.51elapsed 1869%CPU (0avgtext+0avgdata 175704maxresident)k
-0inputs+95904outputs (81major+5770573minor)pagefaults 0swaps
-```
-
-### OCR-D workflow for slower processors
+#### OCR-D workflow for slower processors
 
 ```
 time ocrd process \
@@ -78,11 +72,26 @@ time ocrd process \
   "tesserocr-recognize -I OCR-D-SEG-DEWARP -O OCRD_SLOWER_PROCESSOR -P textequiv_level glyph -P overwrite_segments true -P model german_print"
 ```
 
-This workflow [fails in the last step (text recognition)](https://github.com/OCR-D/ocrd_all/issues/450) after running 3:31:50 hours.
+This workflow reports [errors in the last step (text recognition)](https://github.com/OCR-D/ocrd_all/issues/450) after running 3:31:50 hours.
+Nevertheless it produces PAGE XML files with text recognition results.
 The total computation time is 18552 s or 5:09:12 h, peak memory usage is 8765644 KiB:
 ```
 13658.20user 4893.78system 3:31:50elapsed 145%CPU (0avgtext+0avgdata 8765644maxresident)k
 60952inputs+3116224outputs (23major+35608871minor)pagefaults 0swaps
+```
+
+### Create ALTO XML from PAGE XML
+```
+# Convert the PAGE XML output from the previous step into ALTO XML files.
+# time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto"
+time ocrd-fileformat-transform -I PAGE_GERMAN_PRINT -O ALTO_GERMAN_PRINT -P from-to "page alto" -P script-args '--no-check-border'
+```
+
+The final step [failed with an error](https://github.com/OCR-D/ocrd_fileformat/issues/59) and no ALTO XML files were produced.
+This could be fixed by adding a parameter `-P script-args '--no-check-border'`. The duration is about 1 minute for all pages, but it takes a surprisingly high total computation time of 15:15 min. This is caused by excessive parallel computing. A 2nd run had a total computation time of 963 s or 16:03 min:
+```
+284.46user 678.53system 0:51.51elapsed 1869%CPU (0avgtext+0avgdata 175704maxresident)k
+0inputs+95904outputs (81major+5770573minor)pagefaults 0swaps
 ```
 
 ## Minimal Tesseract workflow

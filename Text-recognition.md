@@ -40,6 +40,8 @@ ocrd workspace clone -a -q DEFAULT https://digi.bib.uni-mannheim.de/periodika/fi
 
 ### Run segmentation and text recognition (and optionally additional OCR-D processors)
 
+The OCR-D documentation recommends [three different workflows](https://ocr-d.de/en/workflows).
+
 #### Minimal OCR-D workflow
 
 ```
@@ -57,6 +59,28 @@ A 2nd run was a little bit faster (total computation time 1909 s or 31:49 min):
 ```
 1618.09user 290.89system 26:17.10elapsed 121%CPU (0avgtext+0avgdata 3915736maxresident)k
 0inputs+236896outputs (0major+6837265minor)pagefaults 0swaps
+```
+
+#### Workflow for best results for selected pages
+
+```
+time ocrd process \
+  "cis-ocropy-binarize -I DEFAULT -O OCR-D-BIN" \
+  "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
+  "skimage-binarize -I OCR-D-CROP -O OCR-D-BIN2 -P method li" \
+  "skimage-denoise -I OCR-D-BIN2 -O OCR-D-BIN-DENOISE -P level-of-operation page" \
+  "tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page" \
+  "cis-ocropy-segment -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG -P level-of-operation page" \
+  "cis-ocropy-dewarp -I OCR-D-SEG -O OCR-D-SEG-LINE-RESEG-DEWARP" \
+  "calamari-recognize -I OCR-D-SEG-LINE-RESEG-DEWARP -O OCR-D-OCR -P checkpoint_dir qurator-gt4histocr-1.0"
+```
+
+This [workflow does not recognize any text](https://github.com/OCR-D/ocrd_all/issues/451).
+It looks like the segmentation step does not output text regions which are required by the following dewarping and recognition steps.
+Therefore this workflow terminates rather early after less than two hours:
+```
+6987.72user 1027.41system 1:53:37elapsed 117%CPU (0avgtext+0avgdata 2697356maxresident)k
+26184inputs+592168outputs (21major+47729693minor)pagefaults 0swaps
 ```
 
 #### OCR-D workflow for slower processors

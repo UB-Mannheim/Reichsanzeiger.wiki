@@ -63,6 +63,7 @@ A 2nd run was a little bit faster (total computation time 1909 s or 31:49 min):
 
 #### Workflow for best results for selected pages
 
+Initially the recommended workflow for best results was tried:
 ```
 time ocrd process \
   "cis-ocropy-binarize -I DEFAULT -O OCR-D-BIN" \
@@ -81,6 +82,12 @@ Therefore this workflow terminates rather early after less than two hours:
 ```
 6987.72user 1027.41system 1:53:37elapsed 117%CPU (0avgtext+0avgdata 2697356maxresident)k
 26184inputs+592168outputs (21major+47729693minor)pagefaults 0swaps
+```
+
+To fix this workflow, the failing segmentation processor `cis-ocropy-segment` was replaced by `eynollah-segment`. Eynollah finished the segmentation after 6:27:44 hours. It creates too many threads and therefore wastes much system time with scheduling, in total 342380 s or 95:06:20 h computation time. The available GPU was not used. The segmentation used up 16 GiB memory:
+```
+282805.62user 59574.09system 6:27:44elapsed 1471%CPU (0avgtext+0avgdata 16351628maxresident)k
+36992inputs+70096outputs (249major+399930411minor)pagefaults 0swaps
 ```
 
 #### OCR-D workflow for slower processors

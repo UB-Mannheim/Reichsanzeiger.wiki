@@ -90,6 +90,12 @@ To fix this workflow, the failing segmentation processor `cis-ocropy-segment` wa
 36992inputs+70096outputs (249major+399930411minor)pagefaults 0swaps
 ```
 
+Based on the Eynollah results the following dewarping takes 43 min:
+```
+2567.00user 22.90system 42:55.86elapsed 100%CPU (0avgtext+0avgdata 639396maxresident)k
+22520inputs+786496outputs (24major+3466810minor)pagefaults 0swaps
+```
+
 #### OCR-D workflow for slower processors
 
 ```

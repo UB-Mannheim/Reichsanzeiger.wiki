@@ -8,6 +8,9 @@ The [digital edition of the Reichsanzeiger](https://digi.bib.uni-mannheim.de/per
 
 Here we inform about changes in the digital presentation.
 
+### 2019–2024
+A [new online edition](https://digi.bib.uni-mannheim.de/periodika/zeitungen) for the years 1871–1945 (Deutsches Reich, Weimarer Republik, NS-Zeit) could be prepared thanks to funding from [Deutsche Forschungsgemeinschaft (DFG)](https://www.dfg.de/). It is also available in the German Digital Library [Deutsches Zeitungsportal](https://www.deutsche-digitale-bibliothek.de/newspaper).
+
 ### 2020-11-21
 The years [1828](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ausgaben/1828) and [1829](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/ausgaben/1829) are now completed by paperscans.
 

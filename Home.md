@@ -1,5 +1,8 @@
 Welcome to the Reichsanzeiger wiki!
 
+This work was partially funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – [422758594](https://gepris.dfg.de/gepris/projekt/422758594?language=en)<br>
+Diese Arbeit wurde teilweise gefördert durch die Deutsche Forschungsgemeinschaft (DFG) – [422758594](https://gepris.dfg.de/gepris/projekt/422758594?language=de)
+
 ## Digital edition of the Reichsanzeiger
 
 The [digital edition of the Reichsanzeiger](https://digi.bib.uni-mannheim.de/periodika/reichsanzeiger/) is prepared by Mannheim University Library. Report any issues [here](https://github.com/UB-Mannheim/Reichsanzeiger/issues).

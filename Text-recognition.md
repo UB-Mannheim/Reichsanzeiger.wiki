@@ -96,6 +96,12 @@ Based on the Eynollah results the following dewarping takes 43 min:
 22520inputs+786496outputs (24major+3466810minor)pagefaults 0swaps
 ```
 
+The final text recognition with calamari-recognize runs 2:04:36 hours, using 14309 s or 3:58:29 h computation time and up to 6 GiB memory:
+```
+12910.53user 1398.25system 2:04:36elapsed 191%CPU (0avgtext+0avgdata 6134644maxresident)k
+13184inputs+120776outputs (5major+10706645minor)pagefaults 0swaps
+```
+
 #### OCR-D workflow for slower processors
 
 ```

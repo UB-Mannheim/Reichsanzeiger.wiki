@@ -40,7 +40,7 @@ ocrd workspace clone -a -q DEFAULT https://digi.bib.uni-mannheim.de/periodika/fi
 
 ### Run segmentation and text recognition (and optionally additional OCR-D processors)
 
-The OCR-D documentation recommends [three different workflows](https://ocr-d.de/en/workflows).
+The OCR-D documentation recommends [three different workflows](https://ocr-d.de/en/workflows#recommendations).
 
 #### Minimal OCR-D workflow
 
